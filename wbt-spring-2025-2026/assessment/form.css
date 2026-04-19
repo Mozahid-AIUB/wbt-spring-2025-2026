@@ -1,0 +1,18 @@
+#middlepos {
+    justify-content: center;
+    display: flex;
+}
+
+span {
+    color: red;
+}
+
+tr {}
+
+td {
+    padding: 5px;
+}
+
+tr:first-child {
+    text-align: left;
+}

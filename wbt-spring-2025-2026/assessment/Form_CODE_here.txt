@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation Forms</title>
+    <link rel="stylesheet" href="/form.css">
+</head>
+
+<body>
+    <div>
+        </fieldset>
+        <table id="middlepos">
+            <thead>
+
+            </thead>
+            <tbody>
+                <tr>
+                    <td>First Name <span>*</span></td>
+                    <td><input type="text" required></td>
+                </tr>
+                <tr>
+                    <td>Last Name <span>*</span></td>
+                    <td><input type="text" required></td>
+                </tr>
+                <tr>
+                    <td>Company</td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>Address 1 <span>*</span></td>
+                    <td><input type="text" required></td>
+                </tr>
+                <tr>
+                    <td>Address 2 <span>*</span></td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td><label>City <span>*</span></label></td>
+                    <td><input type="text" required></td>
+                </tr>
+                <tr>
+                    <td>State <span>*</span></td>
+                    <td><select required>
+                            <option>Select a state</option>
+                            <option>Dhaka</option>
+                            <option>Khulna</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label>Zip Code <span>*</span></label></td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td><label>Country <span>*</span></label></td>
+                    <td><select>
+                            <option>Select a Country</option>
+                            <option>Dhaka</option>
+                            <option>Khulna</option>
+                        </select>
+                    </td>
+                <tr>
+                    <td><label>Phone</label></td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td><label>Fax</label></td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td><label>Email <span>*</span></td>
+                    <td><input type="text" required></td>
+                </tr>
+                <tr>
+                    <td><label>Donation Amount <span>*</span></label><br /><label>(Cheek a buttn or type in your
+                            amount)</label></td>
+                    <td><input required type="checkbox">None
+                        <input type="checkbox">$50
+                        <input type="checkbox">$70
+                        <input type="checkbox">$100
+                        <input type="checkbox">$230
+                        <input type="checkbox">Others
+                    </td>
+
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><label>Other amount $</label><input type="text"></td>
+                </tr>
+                <tr>
+                    <td><label>Recurring Donation</label><br />
+                        <label>(Cheek if yes)</label>
+                    </td>
+                    <td><input type="checkbox">I am interested in giving on regular basis.</td>
+                </tr>
+                <tr>
+                    <td><label></label></td>
+                    <td><label>Monthly Credit Card $ </label>
+                        <input type="text">
+
+                        For<label> </label> <input type="text">
+                        Months
+                    </td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td> <button>Submit<input type="button"></button> <button><input type="reset"></button></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+        <div>
+
+
+
+        </div>
+
+    </div>
+</body>
+
+</html>
+
+css----
+
+span {
+    color: red;
+}
+
+tr {}
+
+td {
+    padding: 5px;
+}
+
+tr:first-child {
+    text-align: left;
+}

@@ -1,0 +1,50 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 30px 20px;
+    background: #0f172a;
+    /* dark professional color */
+    color: white;
+}
+
+/* Name */
+.name {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+/* Role */
+.role {
+    display: block;
+    margin-top: 8px;
+    color: #94a3b8;
+    font-size: 18px;
+}
+
+/* Navbar */
+.navbar {
+    margin-top: 25px;
+}
+
+/* Navigation links */
+.navbar a {
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.navbar a:hover {
+    color: #38bdf8;
+}
